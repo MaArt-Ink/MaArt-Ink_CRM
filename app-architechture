@@ -1,0 +1,20 @@
+Feature-Sliced Design (FSD)
+src/
+    app/
+        (setup)
+        router, global providers, Supabase client init
+    pages/
+        routing
+        DashboardPage, CustomersPage, SalesPage, InventoryPage
+    widgets/
+        layout
+        Sidebar, Navbar, Cards, ActivityFeed
+    features/
+        business-logic
+        add-customer, create-deal, update-stock, pricing-calculator
+    entities/
+        data models - your core business objects. Each entity (customer, product, deal) has its own folder with
+        customer, deal, product, invoice –each with model, api, ui
+    shared/
+        reusable -  things used everywhere
+        ui-components, hooks, utils, supabase.js, constants
