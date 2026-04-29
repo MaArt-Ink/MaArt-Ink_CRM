@@ -1,3 +1,11 @@
+// src/App.jsx
+import { Providers } from '@/app/providers'
+import { AppRouter } from '@/app/router'
+
 export default function App() {
-  return <div className="bg-blue-500 text-white p-4 rounded-lg">Tailwind v4 works!</div>
+  return (
+    <Providers>
+      <AppRouter />
+    </Providers>
+  )
 }
